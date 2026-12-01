@@ -1,8 +1,8 @@
-# Ludus — gym management for India's independent gyms
+# Spotter — gym management for India's independent gyms
 
-> **Showcase repository.** Ludus is a private, pre-launch product, so its source code is not public. This repo documents what it does, how it's built and how it's tested. Happy to walk through the code live in an interview: [linkedin.com/in/aarya-j](https://www.linkedin.com/in/aarya-j).
+> **Showcase repository.** Spotter is a private, pre-launch product, so its source code is not public. This repo documents what it does, how it's built and how it's tested. Happy to walk through the code live in an interview: [linkedin.com/in/aarya-j](https://www.linkedin.com/in/aarya-j).
 
-Ludus runs a gym end to end: memberships and renewals, GST-correct billing and UPI collection, check-ins, classes and personal training, staff roles, and a member app. It's built for India's value-tier gyms, which make up about 80% of all fitness facilities ([Deloitte × HFA, 2025](https://www.healthandfitness.org/wp-content/uploads/India-Fitness-Market-2025_FINAL_Print.pdf)).
+Spotter runs a gym end to end: memberships and renewals, GST-correct billing and UPI collection, check-ins, classes and personal training, staff roles, and a member app. It's built for India's value-tier gyms, which make up about 80% of all fitness facilities ([Deloitte × HFA, 2025](https://www.healthandfitness.org/wp-content/uploads/India-Fitness-Market-2025_FINAL_Print.pdf)).
 
 ![Gym console dashboard](docs/screenshots/dashboard.png)
 
